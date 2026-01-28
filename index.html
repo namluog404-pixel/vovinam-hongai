@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>CLB Vovinam THPT Hòn Gai</title>
+    <style>
+        :root {
+            --blue: #0b2c4a;
+            --yellow: #f5c400;
+            --light: #f4f6f8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* ===== Header ===== */
+        header {
+            background: var(--blue);
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        header img {
+            height: 50px;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        /* ===== Hero ===== */
+        .hero {
+            background: linear-gradient(
+                rgba(11,44,74,0.85),
+                rgba(11,44,74,0.85)
+            ),
+            url("https://images.unsplash.com/photo-1590556409324-aa1d726e5c3c") center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.4rem;
+            margin-bottom: 15px;
+            color: var(--yellow);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* ===== Sections ===== */
+        section {
+            padding: 60px 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section h3 {
+            color: var(--blue);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            border-left: 6px solid var(--yellow);
+            padding-left: 12px;
+        }
+
+        /* ===== Training Schedule ===== */
+        .schedule {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+        .schedule ul {
+            list-style: none;
+        }
+
+        .schedule li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .schedule li:last-child {
+            border-bottom: none;
+        }
+
+        /* ===== Form ===== */
+        .form-box {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        form {
+            display: grid;
+            gap: 15px;
+        }
+
+        input, select, button {
+            padding: 12px 14px;
+            font-size: 1rem;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: var(--yellow);
+        }
+
+        button {
+            background: var(--blue);
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: var(--yellow);
+            color: var(--blue);
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            background: var(--blue);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <!-- Thay src logo bằng logo thật của CLB/trường -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Vovinam_logo.svg/512px-Vovinam_logo.svg.png" alt="Logo Vovinam">
+    <h1>CLB Vovinam – THPT Hòn Gai</h1>
+</header>
+
+<div class="hero">
+    <h2>Bàn tay thép đặt trên trái tim nhiệt huyết</h2>
+    <p>
+        Nơi rèn luyện thể chất, hun đúc tinh thần và lan tỏa võ đạo
+        Vovinam trong học sinh Trường THPT Hòn Gai.
+    </p>
+</div>
+
+<section>
+    <h3>Giới thiệu & Truyền thống</h3>
+    <p>
+        CLB Vovinam Trường THPT Hòn Gai là nơi hội tụ những học sinh yêu thích
+        võ thuật dân tộc Việt Nam. Trải qua nhiều năm hoạt động, CLB không chỉ
+        đạt được những thành tích đáng tự hào trong các giải đấu học sinh mà
+        còn góp phần xây dựng nếp sống kỷ luật, tinh thần đoàn kết và ý chí
+        vươn lên cho các thế hệ học trò.
+    </p>
+</section>
+
+<section>
+    <h3>Lịch tập luyện</h3>
+    <div class="schedule">
+        <ul>
+            <li>📅 Thứ 3 & Thứ 5: 16h30 – 18h00</li>
+            <li>📅 Thứ 7: 8h00 – 10h00</li>
+            <li>📍 Địa điểm: Sân thể chất – THPT Hòn Gai</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h3>Đăng ký tham gia CLB</h3>
+    <div class="form-box">
+        <form>
+            <input type="text" placeholder="Họ và tên" required>
+            <input type="text" placeholder="Lớp" required>
+            <input type="tel" placeholder="Số điện thoại" required>
+
+            <select required>
+                <option value="">Bạn đã từng tập võ chưa?</option>
+                <option>Có</option>
+                <option>Chưa</option>
+            </select>
+
+            <button type="submit">Gửi đăng ký</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    © 2026 CLB Vovinam – Trường THPT Hòn Gai
+</footer>
+
+</body>
+</html>
